@@ -1,6 +1,6 @@
-﻿**English** | [蝜?銝剜?](GUI_????.md)
+**English** | [繁體中文](GUI-操作手冊)
 
-# deployctl Desktop ??User Guide
+# deployctl Desktop — User Guide
 
 **Version:** deployctl-desktop  
 **Platform:** Windows 10 / 11
@@ -39,7 +39,7 @@
 
 ## 1. Overview
 
-deployctl Desktop is a graphical deployment management tool built with Avalonia UI. It covers release packaging, multi-environment deployment, backup and auditing ??all through mouse clicks and drop-downs, with no commands to type.
+deployctl Desktop is a graphical deployment management tool built with Avalonia UI. It covers release packaging, multi-environment deployment, backup and auditing — all through mouse clicks and drop-downs, with no commands to type.
 
 | Module | Description |
 |---|---|
@@ -70,14 +70,24 @@ Double-click **deployctl-desktop.exe** to launch the desktop GUI.
 The main window has two areas: the **left navigation panel** (200 px wide) and the **right content area**.
 
 ```
-????????????????????砂???????????????????????????????????????????? deployctl       ??                                       ????                 ??        (content area)                 ???? ??Applications  ??                                       ???? ??Releases      ??  Shows the UI for the selected        ???? ??Deploy        ??  feature (grids, filters, buttons)    ???? ??Backups       ??                                       ???? ??History       ??                                       ???? ??Recovery      ??                                       ??????????????????????氯??????????????????????????????????????????```
+┌──────────────────┬────────────────────────────────────────┐
+│  deployctl       │                                        │
+│                  │         (content area)                 │
+│  ▸ Applications  │                                        │
+│  ▸ Releases      │   Shows the UI for the selected        │
+│  ▸ Deploy        │   feature (grids, filters, buttons)    │
+│  ▸ Backups       │                                        │
+│  ▸ History       │                                        │
+│  ▸ Recovery      │                                        │
+└──────────────────┴────────────────────────────────────────┘
+```
 
 | Area | Description |
 |---|---|
 | Left navigation panel | Shows the system title and the feature list; click an item to switch the right panel |
 | Right content area | Shows the UI for the selected feature |
 
-> **Note:** The default window size is 1100 ? 720. Toolbars wrap onto multiple lines when the window is narrow, so nothing is hidden.
+> **Note:** The default window size is 1100 × 720. Toolbars wrap onto multiple lines when the window is narrow, so nothing is hidden.
 
 ---
 
@@ -126,7 +136,7 @@ Click **Applications** in the left panel. This page manages all applications, en
 2. Select the parent application and environment.
 3. Enter the target name, OS type (Windows / Linux).
 4. Enter the host name (defaults to `localhost`).
-5. Enter or **Browse??* to pick the deployment path.
+5. Enter or **Browse…** to pick the deployment path.
 6. Set the backup exclude directories (default `log;logs`; separate multiple entries with `;`).
 7. Click **OK**.
 
@@ -162,7 +172,7 @@ Click **Releases** in the left panel. Each release is an immutable, packaged sna
 2. Click **Create Release**.
 3. Fill in:
    - Version (required)
-   - Source folder path ??the directory to package (required)
+   - Source folder path — the directory to package (required)
    - Notes (optional)
 4. Click **OK**. The source folder is compressed and a SHA-256 checksum is computed for every file.
 5. The new release appears in the grid.
@@ -182,7 +192,7 @@ Click **Releases** in the left panel. Each release is an immutable, packaged sna
 
 Click **Deploy** in the left panel. This is the core page: diff, dry-run, deploy and rollback.
 
-**Target selector (top of page):** Choose **Application ??Environment ??Target ??Release** in order. The drop-downs cascade; all actions use the current selection.
+**Target selector (top of page):** Choose **Application → Environment → Target → Release** in order. The drop-downs cascade; all actions use the current selection.
 
 **Buttons:**
 
@@ -200,9 +210,9 @@ Compares the selected release against what is currently deployed on the target. 
 1. Select application, environment, target and release.
 2. Click **Diff**.
 3. The result panel shows:
-   - `+` ??file added
-   - `~` ??file modified
-   - `-` ??file removed
+   - `+` — file added
+   - `~` — file modified
+   - `-` — file removed
 4. A summary line shows the count of added, modified, deleted and unchanged files.
 
 ### 6.2 Dry Run
@@ -365,4 +375,3 @@ A: The OS reclaims disk space after file deletion; it may take a few seconds to 
 
 **Q: "Source folder does not exist" when creating a release?**  
 A: Verify the source path is correct and that the current user has read access to it.
-
