@@ -21,4 +21,4 @@ deployctl 是一套跨平台（Windows / Linux）的應用程式部署與版本�
 
 ---
 
-原始碼：[JeffChen19910528/CICDTools](https://github.com/JeffChen19910528/CICDTools)
+原始碼：[JeffChen19910528/deployctl](https://github.com/JeffChen19910528/deployctl)
